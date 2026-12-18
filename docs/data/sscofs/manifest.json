@@ -1,35 +1,30 @@
 {
   "status": "ok",
   "source": "NOAA SSCOFS",
-  "cycle_time": "2026-12-17T15:00:00Z",
-  "generated_at": "2026-12-17T21:13:41Z",
+  "cycle_time": "2026-12-17T21:00:00Z",
+  "generated_at": "2026-12-18T02:20:11Z",
   "grid_stride": 3,
   "sample_depth_m": 0.0,
   "frames": [
     {
-      "file": "data/sscofs/frame-20261217T160000Z.json",
-      "valid_time": "2026-12-17T16:00:00Z",
+      "file": "data/sscofs/frame-20261217T220000Z.json",
+      "valid_time": "2026-12-17T22:00:00Z",
       "points": 7210
-    },
-    {
-      "file": "data/sscofs/frame-20261217T180000Z.json",
-      "valid_time": "2026-12-17T18:00:00Z",
-      "points": 7208
-    },
-    {
-      "file": "data/sscofs/frame-20261217T210000Z.json",
-      "valid_time": "2026-12-17T21:00:00Z",
-      "points": 7209
     },
     {
       "file": "data/sscofs/frame-20261218T000000Z.json",
       "valid_time": "2026-12-18T00:00:00Z",
-      "points": 7197
+      "points": 7198
     },
     {
       "file": "data/sscofs/frame-20261218T030000Z.json",
       "valid_time": "2026-12-18T03:00:00Z",
-      "points": 7191
+      "points": 7190
+    },
+    {
+      "file": "data/sscofs/frame-20261218T060000Z.json",
+      "valid_time": "2026-12-18T06:00:00Z",
+      "points": 7210
     },
     {
       "file": "data/sscofs/frame-20261218T090000Z.json",
@@ -47,14 +42,29 @@
       "points": 7210
     },
     {
+      "file": "data/sscofs/frame-20261218T180000Z.json",
+      "valid_time": "2026-12-18T18:00:00Z",
+      "points": 7209
+    },
+    {
+      "file": "data/sscofs/frame-20261218T210000Z.json",
+      "valid_time": "2026-12-18T21:00:00Z",
+      "points": 7209
+    },
+    {
       "file": "data/sscofs/frame-20261219T030000Z.json",
       "valid_time": "2026-12-19T03:00:00Z",
       "points": 7179
     },
     {
-      "file": "data/sscofs/frame-20261219T150000Z.json",
-      "valid_time": "2026-12-19T15:00:00Z",
+      "file": "data/sscofs/frame-20261219T090000Z.json",
+      "valid_time": "2026-12-19T09:00:00Z",
       "points": 7210
+    },
+    {
+      "file": "data/sscofs/frame-20261219T210000Z.json",
+      "valid_time": "2026-12-19T21:00:00Z",
+      "points": 7208
     }
   ]
 }
