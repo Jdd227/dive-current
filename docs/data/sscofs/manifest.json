@@ -1,24 +1,14 @@
 {
   "status": "ok",
   "source": "NOAA SSCOFS",
-  "cycle_time": "2026-12-19T03:00:00Z",
-  "generated_at": "2026-12-19T10:46:57Z",
+  "cycle_time": "2026-12-19T09:00:00Z",
+  "generated_at": "2026-12-19T15:54:24Z",
   "grid_stride": 3,
   "sample_depth_m": 0.0,
   "frames": [
     {
-      "file": "data/sscofs/frame-20261219T040000Z.json",
-      "valid_time": "2026-12-19T04:00:00Z",
-      "points": 7181
-    },
-    {
-      "file": "data/sscofs/frame-20261219T060000Z.json",
-      "valid_time": "2026-12-19T06:00:00Z",
-      "points": 7205
-    },
-    {
-      "file": "data/sscofs/frame-20261219T090000Z.json",
-      "valid_time": "2026-12-19T09:00:00Z",
+      "file": "data/sscofs/frame-20261219T100000Z.json",
+      "valid_time": "2026-12-19T10:00:00Z",
       "points": 7210
     },
     {
@@ -49,7 +39,12 @@
     {
       "file": "data/sscofs/frame-20261220T030000Z.json",
       "valid_time": "2026-12-20T03:00:00Z",
-      "points": 7169
+      "points": 7170
+    },
+    {
+      "file": "data/sscofs/frame-20261220T060000Z.json",
+      "valid_time": "2026-12-20T06:00:00Z",
+      "points": 7188
     },
     {
       "file": "data/sscofs/frame-20261220T090000Z.json",
@@ -62,9 +57,14 @@
       "points": 7210
     },
     {
-      "file": "data/sscofs/frame-20261221T030000Z.json",
-      "valid_time": "2026-12-21T03:00:00Z",
-      "points": 7164
+      "file": "data/sscofs/frame-20261220T210000Z.json",
+      "valid_time": "2026-12-20T21:00:00Z",
+      "points": 7209
+    },
+    {
+      "file": "data/sscofs/frame-20261221T090000Z.json",
+      "valid_time": "2026-12-21T09:00:00Z",
+      "points": 7211
     }
   ]
 }
