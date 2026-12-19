@@ -1,24 +1,14 @@
 {
   "status": "ok",
   "source": "NOAA SSCOFS",
-  "cycle_time": "2026-12-19T09:00:00Z",
-  "generated_at": "2026-12-19T15:54:24Z",
+  "cycle_time": "2026-12-19T15:00:00Z",
+  "generated_at": "2026-12-19T20:16:00Z",
   "grid_stride": 3,
   "sample_depth_m": 0.0,
   "frames": [
     {
-      "file": "data/sscofs/frame-20261219T100000Z.json",
-      "valid_time": "2026-12-19T10:00:00Z",
-      "points": 7210
-    },
-    {
-      "file": "data/sscofs/frame-20261219T120000Z.json",
-      "valid_time": "2026-12-19T12:00:00Z",
-      "points": 7210
-    },
-    {
-      "file": "data/sscofs/frame-20261219T150000Z.json",
-      "valid_time": "2026-12-19T15:00:00Z",
+      "file": "data/sscofs/frame-20261219T160000Z.json",
+      "valid_time": "2026-12-19T16:00:00Z",
       "points": 7210
     },
     {
@@ -39,17 +29,22 @@
     {
       "file": "data/sscofs/frame-20261220T030000Z.json",
       "valid_time": "2026-12-20T03:00:00Z",
-      "points": 7170
+      "points": 7168
     },
     {
       "file": "data/sscofs/frame-20261220T060000Z.json",
       "valid_time": "2026-12-20T06:00:00Z",
-      "points": 7188
+      "points": 7189
     },
     {
       "file": "data/sscofs/frame-20261220T090000Z.json",
       "valid_time": "2026-12-20T09:00:00Z",
       "points": 7210
+    },
+    {
+      "file": "data/sscofs/frame-20261220T120000Z.json",
+      "valid_time": "2026-12-20T12:00:00Z",
+      "points": 7209
     },
     {
       "file": "data/sscofs/frame-20261220T150000Z.json",
@@ -59,12 +54,17 @@
     {
       "file": "data/sscofs/frame-20261220T210000Z.json",
       "valid_time": "2026-12-20T21:00:00Z",
-      "points": 7209
+      "points": 7208
     },
     {
-      "file": "data/sscofs/frame-20261221T090000Z.json",
-      "valid_time": "2026-12-21T09:00:00Z",
-      "points": 7211
+      "file": "data/sscofs/frame-20261221T030000Z.json",
+      "valid_time": "2026-12-21T03:00:00Z",
+      "points": 7164
+    },
+    {
+      "file": "data/sscofs/frame-20261221T150000Z.json",
+      "valid_time": "2026-12-21T15:00:00Z",
+      "points": 7210
     }
   ]
 }
