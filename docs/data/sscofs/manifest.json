@@ -1,35 +1,25 @@
 {
   "status": "ok",
   "source": "NOAA SSCOFS",
-  "cycle_time": "2026-12-24T21:00:00Z",
-  "generated_at": "2026-12-25T03:07:37Z",
+  "cycle_time": "2026-12-25T03:00:00Z",
+  "generated_at": "2026-12-25T12:14:06Z",
   "grid_stride": 3,
   "sample_depth_m": 0.0,
   "frames": [
     {
-      "file": "data/sscofs/frame-20261224T220000Z.json",
-      "valid_time": "2026-12-24T22:00:00Z",
-      "points": 7209
-    },
-    {
-      "file": "data/sscofs/frame-20261225T000000Z.json",
-      "valid_time": "2026-12-25T00:00:00Z",
-      "points": 7208
-    },
-    {
-      "file": "data/sscofs/frame-20261225T030000Z.json",
-      "valid_time": "2026-12-25T03:00:00Z",
-      "points": 7211
+      "file": "data/sscofs/frame-20261225T040000Z.json",
+      "valid_time": "2026-12-25T04:00:00Z",
+      "points": 7191
     },
     {
       "file": "data/sscofs/frame-20261225T060000Z.json",
       "valid_time": "2026-12-25T06:00:00Z",
-      "points": 7155
+      "points": 7156
     },
     {
       "file": "data/sscofs/frame-20261225T090000Z.json",
       "valid_time": "2026-12-25T09:00:00Z",
-      "points": 7153
+      "points": 7154
     },
     {
       "file": "data/sscofs/frame-20261225T120000Z.json",
@@ -52,6 +42,11 @@
       "points": 7210
     },
     {
+      "file": "data/sscofs/frame-20261226T000000Z.json",
+      "valid_time": "2026-12-26T00:00:00Z",
+      "points": 7209
+    },
+    {
       "file": "data/sscofs/frame-20261226T030000Z.json",
       "valid_time": "2026-12-26T03:00:00Z",
       "points": 7210
@@ -59,12 +54,17 @@
     {
       "file": "data/sscofs/frame-20261226T090000Z.json",
       "valid_time": "2026-12-26T09:00:00Z",
-      "points": 7147
+      "points": 7149
     },
     {
-      "file": "data/sscofs/frame-20261226T210000Z.json",
-      "valid_time": "2026-12-26T21:00:00Z",
-      "points": 7210
+      "file": "data/sscofs/frame-20261226T150000Z.json",
+      "valid_time": "2026-12-26T15:00:00Z",
+      "points": 7207
+    },
+    {
+      "file": "data/sscofs/frame-20261227T030000Z.json",
+      "valid_time": "2026-12-27T03:00:00Z",
+      "points": 7209
     }
   ]
 }
